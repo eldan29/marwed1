@@ -119,8 +119,8 @@ button{font:inherit}
 
 
 .closing{padding:100px 0;text-align:center;background:radial-gradient(ellipse at center,#302619 0,#171512 52%,#11100f 100%)}
-.closing-inner>p:not(.section-kicker){color:#bcb3a6;font-size:24px;margin:0 0 28px}
-.closing h2{margin:8px 0 14px}
+.closing-inner>p:not(.section-kicker){color:#bcb3a6;font-size:14px;margin:0 0 28px}
+.closing h2{margin:8px 0 8px}
 .closing .section-kicker{font-size:16px}
 .footer{border-top:1px solid #302a20;padding:23px 0;}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
